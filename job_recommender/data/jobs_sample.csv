@@ -1,0 +1,25 @@
+id,title,company,location,category,skills,description
+1,Data Scientist,Insight Analytics,Bengaluru,data_ml,python;pandas;scikit-learn;machine learning;sql;statistics,Build predictive models and analyse large datasets to drive business decisions.
+2,Machine Learning Engineer,NeuroTech,Hyderabad,data_ml,python;tensorflow;pytorch;deep learning;mlops;docker,Train and deploy deep learning models into production pipelines.
+3,NLP Engineer,LinguaAI,Pune,data_ml,python;nlp;transformers;pytorch;machine learning,Develop language models for chatbots and text classification.
+4,Data Analyst,RetailIQ,Noida,data_ml,sql;excel;power bi;python;statistics,Create dashboards and reports from sales data for business teams.
+5,Frontend Developer,PixelWorks,Gurugram,web_frontend,html;css;javascript;react;git,Build responsive user interfaces with React and modern CSS.
+6,React Developer,WebNest,Bengaluru,web_frontend,react;javascript;typescript;redux;html;css,Develop single page applications and reusable UI components.
+7,UI Engineer,DesignHub,Mumbai,web_frontend,javascript;css;figma;html;tailwind,Convert Figma designs into accessible and fast web pages.
+8,Web Developer Intern,StartupLab,Dehradun,web_frontend,html;css;javascript;bootstrap;git,Work on company websites and landing pages with the frontend team.
+9,Backend Developer,CloudServe,Pune,backend,java;spring boot;mysql;rest api;git,Design REST APIs and microservices using Java and Spring Boot.
+10,Node.js Developer,APIForge,Noida,backend,node.js;express;mongodb;rest api;javascript,Build scalable server side applications and APIs with Node.js.
+11,Python Backend Engineer,DataPipe,Bengaluru,backend,python;django;postgresql;rest api;docker,Develop backend services and database models using Django.
+12,Software Engineer,CodeCraft,Hyderabad,backend,java;data structures;algorithms;sql;git,Write clean backend code and solve algorithmic problems in a product team.
+13,DevOps Engineer,InfraWorks,Pune,devops_cloud,docker;kubernetes;jenkins;linux;aws;ci/cd,Automate build and deployment pipelines and manage containers.
+14,Cloud Engineer,SkyNet Systems,Gurugram,devops_cloud,aws;terraform;linux;python;networking,Design and maintain cloud infrastructure on AWS using infrastructure as code.
+15,Site Reliability Engineer,UpTime Labs,Bengaluru,devops_cloud,linux;kubernetes;prometheus;python;ci/cd,Keep production systems reliable with monitoring and automation.
+16,Azure Cloud Associate,TechBridge,Noida,devops_cloud,azure;linux;docker;git;networking,Support deployments and cloud operations on Azure.
+17,Android Developer,AppSmiths,Bengaluru,mobile,kotlin;android;java;firebase;rest api,Build and maintain native Android applications.
+18,Flutter Developer,CrossPlat,Jaipur,mobile,flutter;dart;firebase;rest api;git,Develop cross platform mobile apps using Flutter.
+19,iOS Developer,Orchard Apps,Mumbai,mobile,swift;ios;xcode;rest api;git,Create native iOS applications with Swift.
+20,React Native Developer,MobiFlow,Hyderabad,mobile,react native;javascript;redux;firebase;rest api,Build mobile apps for Android and iOS with React Native.
+21,Cybersecurity Analyst,SecureNet,Gurugram,cybersecurity,network security;siem;linux;python;incident response,Monitor threats and respond to security incidents.
+22,Penetration Tester,RedShield,Bengaluru,cybersecurity,penetration testing;kali linux;burp suite;python;networking,Find vulnerabilities in web applications and networks.
+23,SOC Analyst,GuardOps,Pune,cybersecurity,siem;splunk;network security;incident response;linux,Analyse alerts in a security operations centre.
+24,Security Engineer,CryptoSafe,Noida,cybersecurity,cryptography;python;linux;network security;owasp,Implement secure coding practices and review application security.

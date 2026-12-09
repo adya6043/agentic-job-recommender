@@ -1,0 +1,9 @@
+pandas
+matplotlib
+numpy
+scikit-learn
+streamlit
+pdfplumber
+sentence-transformers   # optional but recommended (better matching); code falls back to TF-IDF without it
+anthropic               # optional (LLM-written career advice)
+google-genai             # optional (free Gemini key for the LLM-driven orchestrator)

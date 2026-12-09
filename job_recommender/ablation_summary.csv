@@ -1,0 +1,5 @@
+method,P@5,Hit@1,MRR
+Keyword matching,0.667,0.722,0.81
+TF-IDF cosine,0.756,0.833,0.886
+Sentence-BERT cosine,0.8,0.889,0.944
+Hybrid (proposed),0.889,0.833,0.917

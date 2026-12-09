@@ -1,0 +1,8 @@
+test_resume,keyword_P@4,agentic_P@4
+data_ml,0.75,1.0
+web_frontend,1.0,1.0
+backend,0.75,0.75
+devops_cloud,1.0,1.0
+mobile,0.75,0.75
+cybersecurity,1.0,1.0
+AVERAGE,0.875,0.9166666666666666
